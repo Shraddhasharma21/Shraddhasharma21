@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stationery Shop</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #2c3e50;
+      color: #fff;
+      padding: 15px 20px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+    }
+
+    .nav-links li {
+      margin-left: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .hero {
+      background: #3498db;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background: #2c3e50;
+      color: white;
+      cursor: pointer;
+    }
+
+    .products {
+      padding: 30px;
+      text-align: center;
+    }
+
+    .product-container {
+      display: flex;
+      justify-content: space-around;
+      margin-top: 20px;
+    }
+
+    .product {
+      background: #ecf0f1;
+      padding: 20px;
+      width: 30%;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        flex-direction: column;
+      }
+
+      .product-container {
+        flex-direction: column;
+      }
+
+      .product {
+        width: 100%;
+        margin-bottom: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="logo">📚 Stationery Shop</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to Our Stationery Store</h1>
+    <p>All your school & office supplies in one place</p>
+    <button>Shop Now</button>
+  </section>
+
+  <section class="products">
+    <h2>Our Products</h2>
+
+    <div class="product-container">
+      <div class="product">
+        <h3>Notebook</h3>
+        <p>High-quality notebooks</p>
+      </div>
+
+      <div class="product">
+        <h3>Pens</h3>
+        <p>Smooth writing pens</p>
+      </div>
+
+      <div class="product">
+        <h3>Art Supplies</h3>
+        <p>Creative tools for artists</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Stationery Shop | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
